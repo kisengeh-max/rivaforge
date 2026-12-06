@@ -1,0 +1,20 @@
+RIVAFORGE - Version 0.1 (jeu web)
+
+CONTENU DU DOSSIER
+- index.html    : le jeu (tout est dedans)
+- manifest.json, sw.js, icon-192.png, icon-512.png : permettent d'ajouter le jeu a l'ecran d'accueil
+
+COMMENT LE METTRE EN LIGNE (depuis ton telephone)
+1. Dezippe le dossier (appli Fichiers).
+2. Sur GitHub (navigateur, mode "version pour ordinateur" si besoin) : cree un depot public nomme "rivaforge".
+3. "Add file" > "Upload files" : envoie les 5 fichiers (pas le dossier, les fichiers).
+4. Settings > Pages > Source : "Deploy from a branch" > branche "main" > dossier "/ (root)" > Save.
+5. Attends 1 a 2 minutes. L'adresse sera : https://TON-PSEUDO.github.io/rivaforge/
+6. Ouvre-la dans Chrome > menu (3 points) > "Ajouter a l'ecran d'accueil".
+
+POUR METTRE A JOUR : remplace index.html sur GitHub (Upload files, meme nom). Si l'ancienne version reste affichee, recharge la page deux fois.
+
+ASTUCES
+- Fais glisser le doigt sur la carte pour la deplacer.
+- Bouton x1/x2/x3 : vitesse. Bouton FR/EN : langue.
+- Appui long (1,5 s) sur le bouton FR/EN : efface la sauvegarde et recommence.
