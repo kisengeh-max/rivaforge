@@ -1,7 +1,7 @@
-RIVAFORGE v0.2 - L'usine
+RIVAFORGE v0.3 - Pannes payantes + la ville
 Mise a jour sur GitHub (depuis ton telephone) :
-1. Sur ton depot GitHub : Add file > Upload files.
-2. Envoie TOUT le contenu du ZIP decompresse (index.html, sw.js, manifest.json, icones ET le dossier img). Accepte de remplacer les fichiers.
-3. Commit changes, attends 1 minute, rouvre le jeu et rafraichis la page 2 fois.
+1. Sur ton depot : Add file > Upload files.
+2. Envoie index.html et sw.js (tu peux envoyer aussi manifest.json et les icones). Accepte de remplacer.
+3. Commit changes, attends 1 minute, rouvre le jeu et rafraichis 2 fois.
+Les images sont maintenant DANS index.html : plus de dossier img a envoyer (tu peux supprimer l'ancien).
 Ta sauvegarde est conservee.
-Images : voir img/LISEZ-MOI.txt
